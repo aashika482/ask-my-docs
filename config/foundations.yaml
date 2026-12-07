@@ -1,0 +1,145 @@
+# Papers always in the corpus. Each key phrase must appear in the paper's arXiv title.
+- arxiv_id: "2005.11401"
+  key_phrase: retrieval-augmented generation for knowledge-intensive
+  idea: original RAG
+- arxiv_id: "2002.08909"
+  key_phrase: realm
+  idea: retrieval during pre-training
+- arxiv_id: "2007.01282"
+  key_phrase: leveraging passage retrieval with generative models
+  idea: fusion-in-decoder
+- arxiv_id: "2112.04426"
+  key_phrase: retrieving from trillions of tokens
+  idea: RETRO
+- arxiv_id: "2208.03299"
+  key_phrase: atlas
+  idea: few-shot learning with retrieval
+- arxiv_id: "2305.06983"
+  key_phrase: active retrieval augmented generation
+  idea: FLARE
+- arxiv_id: "2310.11511"
+  key_phrase: self-rag
+  idea: self-checking RAG
+- arxiv_id: "2401.15884"
+  key_phrase: corrective retrieval augmented generation
+  idea: CRAG
+- arxiv_id: "2212.10496"
+  key_phrase: precise zero-shot dense retrieval
+  idea: HyDE
+- arxiv_id: "2307.03172"
+  key_phrase: lost in the middle
+  idea: where in the context information gets lost
+- arxiv_id: "2401.18059"
+  key_phrase: raptor
+  idea: tree of summaries
+- arxiv_id: "2404.16130"
+  key_phrase: from local to global
+  idea: GraphRAG
+- arxiv_id: "2312.10997"
+  key_phrase: retrieval-augmented generation for large language models
+  idea: RAG survey
+- arxiv_id: "2004.04906"
+  key_phrase: dense passage retrieval
+  idea: DPR
+- arxiv_id: "2004.12832"
+  key_phrase: colbert
+  idea: late interaction
+- arxiv_id: "2112.01488"
+  key_phrase: colbertv2
+  idea: efficient late interaction
+- arxiv_id: "1908.10084"
+  key_phrase: sentence-bert
+  idea: sentence embeddings
+- arxiv_id: "2112.09118"
+  key_phrase: unsupervised dense information retrieval
+  idea: Contriever
+- arxiv_id: "2212.03533"
+  key_phrase: weakly-supervised contrastive pre-training
+  idea: E5
+- arxiv_id: "2309.07597"
+  key_phrase: c-pack
+  idea: BGE (this system's embedder)
+- arxiv_id: "2107.05720"
+  key_phrase: splade
+  idea: learned sparse retrieval
+- arxiv_id: "1611.09268"
+  key_phrase: ms marco
+  idea: benchmark; this system's reranker was trained on it
+- arxiv_id: "2104.08663"
+  key_phrase: beir
+  idea: testing retrieval across domains
+- arxiv_id: "2210.07316"
+  key_phrase: mteb
+  idea: embedding benchmark
+- arxiv_id: "1901.04085"
+  key_phrase: passage re-ranking with bert
+  idea: cross-encoder reranking
+- arxiv_id: "2002.10957"
+  key_phrase: minilm
+  idea: this system's reranker's base model
+- arxiv_id: "2304.09542"
+  key_phrase: is chatgpt good at search
+  idea: reranking with an LLM
+- arxiv_id: "2309.15217"
+  key_phrase: ragas
+  idea: faithfulness evaluation
+- arxiv_id: "2311.09476"
+  key_phrase: ares
+  idea: automated RAG evaluation
+- arxiv_id: "2305.14627"
+  key_phrase: generate text with citations
+  idea: citations in answers (ALCE)
+- arxiv_id: "2305.14251"
+  key_phrase: factscore
+  idea: checking facts one claim at a time
+- arxiv_id: "2306.05685"
+  key_phrase: llm-as-a-judge
+  idea: an LLM as the judge
+- arxiv_id: "2311.05232"
+  key_phrase: survey on hallucination
+  idea: hallucination survey
+- arxiv_id: "2201.11903"
+  key_phrase: chain-of-thought prompting
+  idea: step-by-step reasoning
+- arxiv_id: "2210.03629"
+  key_phrase: react
+  idea: reasoning plus actions
+- arxiv_id: "2302.04761"
+  key_phrase: toolformer
+  idea: tool use
+- arxiv_id: "2303.11366"
+  key_phrase: reflexion
+  idea: learning from its own feedback
+- arxiv_id: "2305.10601"
+  key_phrase: tree of thoughts
+  idea: searching over reasoning paths
+- arxiv_id: "2304.03442"
+  key_phrase: generative agents
+  idea: agent memory and simulation
+- arxiv_id: "2305.16291"
+  key_phrase: voyager
+  idea: an agent that keeps learning
+- arxiv_id: "2308.08155"
+  key_phrase: autogen
+  idea: multi-agent conversation
+- arxiv_id: "2308.03688"
+  key_phrase: agentbench
+  idea: agent evaluation
+- arxiv_id: "2310.06770"
+  key_phrase: swe-bench
+  idea: coding agents
+- arxiv_id: "2308.11432"
+  key_phrase: survey on large language model based autonomous agents
+  idea: agents survey
+- arxiv_id: "2309.07864"
+  key_phrase: rise and potential of large language model based agents
+  idea: agents survey
+- arxiv_id: "2212.10511"
+  key_phrase: when not to trust language models
+  idea: retrieving only when needed (adaptive retrieval), PopQA
+- arxiv_id: "2503.09516"
+  key_phrase: search-r1
+  idea: training a model with RL to use a search engine
+- arxiv_id: "2310.08560"
+  key_phrase: memgpt
+  idea: agent memory managed like an operating system

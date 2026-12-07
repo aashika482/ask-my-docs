@@ -1,3 +1,95 @@
 llm:
   provider: google_genai
   model: gemini-3.5-flash-lite
+
+corpus:
+  field_of_study: Computer Science
+  layers:
+    # Semantic Scholar matches queries against titles and abstracts, and stems words
+    # ("agentic" also finds "agent"). title_pattern is a regular expression that the
+    # title must match after lowercasing it and turning hyphens into spaces.
+    rag:
+      query: '"retrieval augmented generation" | "retrieval-augmented" | "retrieval augmentation"'
+      title_pattern: 'retrieval augment|rags?\b'
+      quotas: {2020: 2, 2021: 8, 2022: 24, 2023: 55, 2024: 64, 2025: 60, 2026: 40}
+    agents:
+      query: '"LLM agent" | "language model agent" | (agentic + ("language model" | LLM))'
+      title_pattern: '\bagent|agents?\b'
+      quotas: {2023: 45, 2024: 50, 2025: 59, 2026: 45}
+  # Keep a paper if its main contribution is about RAG or LLM agents: methods,
+  # evaluation, safety, systems, memory or tools, including text tasks in a specific
+  # field and question answering over images, video or documents. Exclude it if (a) RAG
+  # or agents is only a tool for another kind of task or field, such as: image, audio or
+  # video generation, captioning, recognition or classification; graph or other
+  # non-language classification; time series; motion; robotics control; traffic; (b) it
+  # isn't about LLM agents, such as model reports or other meanings of 'agent'; or (c)
+  # it's a survey that repeats one already in the corpus. Repeat means the same topic
+  # and published less than a year apart; keep the most cited, plus at most one survey
+  # that is at least a year newer.
+  # Papers to leave out, each as {id: "2501.01234", reason: "..."}
+  exclude:
+    - {id: "2503.07649", reason: "time series"}
+    - {id: "2606.04135", reason: "time series"}
+    - {id: "2304.01116", reason: "motion generation"}
+    - {id: "2311.13602", reason: "layout generation"}
+    - {id: "2312.13303", reason: "traffic scenarios"}
+    - {id: "2305.19518", reason: "noisy-label image classification"}
+    - {id: "2207.13038", reason: "image generation"}
+    - {id: "2209.14491", reason: "image generation"}
+    - {id: "2309.08051", reason: "audio generation"}
+    - {id: "2307.06940", reason: "video generation"}
+    - {id: "2606.02553", reason: "video generation"}
+    - {id: "2608.25585", reason: "robotics control"}
+    - {id: "2202.08417", reason: "reinforcement learning, not LLM RAG"}
+    - {id: "2104.08108", reason: "image classification"}
+    - {id: "2209.15323", reason: "image captioning"}
+    - {id: "2202.11233", reason: "visual recognition"}
+    - {id: "2207.13162", reason: "image captioning"}
+    - {id: "2301.07094", reason: "image classification"}
+    - {id: "2311.15879", reason: "image captioning"}
+    - {id: "2302.04858", reason: "image captioning"}
+    - {id: "2302.08268", reason: "image captioning"}
+    - {id: "2211.12561", reason: "image generation"}
+    - {id: "2401.05566", reason: "not about LLM agents"}
+    - {id: "2508.06471", reason: "model report"}
+    - {id: "2507.20534", reason: "model report"}
+    - {id: "2606.15007", reason: "model report"}
+    - {id: "2603.22435", reason: "robotics control"}
+    - {id: "2607.08448", reason: "robotics control"}
+    - {id: "2601.11109", reason: "graphics reconstruction"}
+    - {id: "2311.12871", reason: "3D vision-language-action model, not an LLM agent"}
+    - {id: "2405.06211", reason: "survey repeats 2312.10997"}
+    - {id: "2404.10981", reason: "survey repeats 2312.10997"}
+    - {id: "2407.13193", reason: "survey repeats 2312.10997"}
+    - {id: "2410.12837", reason: "survey repeats 2312.10997"}
+    - {id: "2409.14924", reason: "survey repeats 2312.10997"}
+    - {id: "2503.10677", reason: "survey repeats 2508.06401"}
+    - {id: "2506.00054", reason: "survey repeats 2508.06401"}
+    - {id: "2507.18910", reason: "survey repeats 2508.06401"}
+    - {id: "2501.13958", reason: "survey repeats 2408.08921"}
+    - {id: "2501.00309", reason: "survey repeats 2408.08921"}
+    - {id: "2504.08748", reason: "survey repeats 2502.08826"}
+    - {id: "2503.18016", reason: "survey repeats 2502.08826"}
+    - {id: "2504.14891", reason: "survey repeats 2405.07437"}
+    - {id: "2507.09477", reason: "survey repeats 2501.09136"}
+    - {id: "2504.15909", reason: "survey repeats 2501.09136"}
+    - {id: "2504.19678", reason: "survey repeats 2505.10468"}
+    - {id: "2503.21460", reason: "survey repeats 2505.10468"}
+    - {id: "2503.23037", reason: "survey repeats 2505.10468"}
+    - {id: "2504.01990", reason: "survey repeats 2505.10468"}
+    - {id: "2501.06322", reason: "survey repeats 2402.01680"}
+    - {id: "2603.07670", reason: "survey repeats 2512.13564"}
+    - {id: "2507.21504", reason: "survey repeats 2503.16416"}
+    - {id: "2507.21046", reason: "survey repeats 2508.07407"}
+    - {id: "2409.02977", reason: "survey repeats 2404.04834"}
+    - {id: "2602.12430", reason: "survey repeats 2602.20867"}
+    - {id: "2309.16534", reason: "motion forecasting, not LLM agents"}
+    - {id: "2207.10517", reason: "time series"}
+    - {id: "2308.02335", reason: "graph classification"}
+    - {id: "2305.19821", reason: "image captioning"}
+    - {id: "2302.11352", reason: "chest X-ray image tasks"}
+    - {id: "2504.10499", reason: "survey repeats 2408.08921"}
+    - {id: "2506.10408", reason: "survey repeats 2501.09136"}
+    - {id: "2502.06872", reason: "survey repeats 2409.10102"}
+    - {id: "2311.10813", reason: "self-driving path planning, close to vehicle control"}
+    - {id: "2309.11653", reason: "'conversational agents' here means chatbots; a user privacy study, not LLM agents"}

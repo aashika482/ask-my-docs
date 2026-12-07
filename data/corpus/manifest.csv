@@ -1,0 +1,501 @@
+arxiv_id,version,title,primary_category,published,year,layer,citation_count,citations_counted_on
+2302.01560,3,"Describe, Explain, Plan and Select: Interactive Planning with Large Language Models Enables Open-World Multi-Task Agents",cs.AI,2023-02-03,2023,agents,550,2026-12-08
+2303.17760,2,"CAMEL: Communicative Agents for ""Mind"" Exploration of Large Language Model Society",cs.AI,2023-03-31,2023,agents,2301,2026-12-08
+2305.17144,2,Ghost in the Minecraft: Generally Capable Agents for Open-World Environments via Large Language Models with Text-based Knowledge and Memory,cs.AI,2023-05-25,2023,agents,384,2026-12-08
+2305.17390,2,SwiftSage: A Generative Agent with Fast and Slow Thinking for Complex Interactive Tasks,cs.CL,2023-05-27,2023,agents,284,2026-12-08
+2305.19118,4,Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate,cs.CL,2023-05-30,2023,agents,1630,2026-12-08
+2306.02552,3,User Behavior Simulation with Large Language Model based Agents,cs.IR,2023-06-05,2023,agents,278,2026-12-08
+2306.03314,1,Multi-Agent Collaboration: Harnessing the Power of Intelligent LLM Agents,cs.AI,2023-06-05,2023,agents,527,2026-12-08
+2306.06070,3,Mind2Web: Towards a Generalist Agent for the Web,cs.CL,2023-06-09,2023,agents,1758,2026-12-08
+2307.02485,2,Building Cooperative Embodied Agents Modularly with Large Language Models,cs.AI,2023-07-05,2023,agents,378,2026-12-08
+2307.05300,4,Unleashing the Emergent Cognitive Synergy in Large Language Models: A Task-Solving Agent through Multi-Persona Self-Collaboration,cs.AI,2023-07-11,2023,agents,347,2026-12-08
+2307.07924,5,ChatDev: Communicative Agents for Software Development,cs.SE,2023-07-16,2023,agents,1583,2026-12-08
+2307.12856,4,"A Real-World WebAgent with Planning, Long Context Understanding, and Program Synthesis",cs.LG,2023-07-24,2023,agents,449,2026-12-08
+2307.13854,4,WebArena: A Realistic Web Environment for Building Autonomous Agents,cs.AI,2023-07-25,2023,agents,2696,2026-12-08
+2307.14984,3,S$^3$: Social-network Simulation System with Large Language Model-Empowered Agents,cs.SI,2023-07-27,2023,agents,389,2026-12-08
+2308.07201,1,ChatEval: Towards Better LLM-based Evaluators through Multi-Agent Debate,cs.CL,2023-08-14,2023,agents,1048,2026-12-08
+2308.10144,3,ExpeL: LLM Agents Are Experiential Learners,cs.LG,2023-08-20,2023,agents,1485,2026-12-08
+2308.10204,4,ChatEDA: A Large Language Model Powered Autonomous Agent for EDA,cs.AR,2023-08-20,2023,agents,357,2026-12-08
+2308.10848,3,AgentVerse: Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors,cs.CL,2023-08-21,2023,agents,912,2026-12-08
+2308.14296,3,RecMind: Large Language Model Powered Agent For Recommendation,cs.IR,2023-08-28,2023,agents,270,2026-12-08
+2308.16505,3,Recommender AI Agent: Integrating Large Language Models for Interactive Recommendations,cs.IR,2023-08-31,2023,agents,323,2026-12-08
+2309.02427,3,Cognitive Architectures for Language Agents,cs.AI,2023-09-05,2023,agents,649,2026-12-08
+2309.10062,2,SMART-LLM: Smart Multi-Agent Robot Task Planning using Large Language Models,cs.RO,2023-09-18,2023,agents,373,2026-12-08
+2309.11436,4,You Only Look at Screens: Multimodal Chain-of-Action Agents,cs.CL,2023-09-20,2023,agents,226,2026-12-08
+2309.15817,2,Identifying the Risks of LM Agents with an LM-Emulated Sandbox,cs.AI,2023-09-25,2023,agents,901,2026-12-08
+2309.17288,3,AutoAgents: A Framework for Automatic Agent Generation,cs.AI,2023-09-29,2023,agents,338,2026-12-08
+2309.17452,4,ToRA: A Tool-Integrated Reasoning Agent for Mathematical Problem Solving,cs.CL,2023-09-29,2023,agents,358,2026-12-08
+2310.02124,3,Exploring Collaboration Mechanisms for LLM Agents: A Social Psychology View,cs.CL,2023-10-03,2023,agents,313,2026-12-08
+2310.02170,2,A Dynamic LLM-Powered Agent Network for Task-Oriented Agent Collaboration,cs.CL,2023-10-03,2023,agents,404,2026-12-08
+2310.03302,2,MLAgentBench: Evaluating Language Agents on Machine Learning Experimentation,cs.LG,2023-10-05,2023,agents,505,2026-12-08
+2310.04406,3,Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models,cs.AI,2023-10-06,2023,agents,820,2026-12-08
+2310.05915,1,FireAct: Toward Language Agent Fine-tuning,cs.CL,2023-10-09,2023,agents,307,2026-12-08
+2310.09233,1,AgentCF: Collaborative Learning with Autonomous Language Agents for Recommender Systems,cs.IR,2023-10-13,2023,agents,268,2026-12-08
+2310.10158,2,Character-LLM: A Trainable Agent for Role-Playing,cs.CL,2023-10-16,2023,agents,573,2026-12-08
+2310.10436,4,EconAgent: Large Language Model-Empowered Agents for Simulating Macroeconomic Activities,cs.AI,2023-10-16,2023,agents,263,2026-12-08
+2310.11667,2,SOTOPIA: Interactive Evaluation for Social Intelligence in Language Agents,cs.AI,2023-10-18,2023,agents,526,2026-12-08
+2310.12823,2,AgentTuning: Enabling Generalized Agent Abilities for LLMs,cs.CL,2023-10-19,2023,agents,472,2026-12-08
+2310.16427,2,PromptAgent: Strategic Planning with Language Models Enables Expert-level Prompt Optimization,cs.CL,2023-10-25,2023,agents,329,2026-12-08
+2310.17976,4,InCharacter: Evaluating Personality Fidelity in Role-Playing Agents through Psychological Interviews,cs.CL,2023-10-27,2023,agents,271,2026-12-08
+2311.05437,1,LLaVA-Plus: Learning to Use Tools for Creating Multimodal Agents,cs.CV,2023-11-09,2023,agents,291,2026-12-08
+2311.05997,3,JARVIS-1: Open-World Multi-task Agents with Memory-Augmented Multimodal Language Models,cs.AI,2023-11-10,2023,agents,264,2026-12-08
+2311.10537,4,MedAgents: Large Language Models as Collaborators for Zero-shot Medical Reasoning,cs.CL,2023-11-16,2023,agents,626,2026-12-08
+2312.08914,3,CogAgent: A Visual Language Model for GUI Agents,cs.CV,2023-12-14,2023,agents,1005,2026-12-08
+2312.11242,6,MAC-SQL: A Multi-Agent Collaborative Framework for Text-to-SQL,cs.CL,2023-12-18,2023,agents,380,2026-12-08
+2312.11970,1,Large Language Models Empowered Agent-based Modeling and Simulation: A Survey and Perspectives,cs.AI,2023-12-19,2023,agents,621,2026-12-08
+2312.13771,3,AppAgent: Multimodal Agents as Smartphone Users,cs.CV,2023-12-21,2023,agents,621,2026-12-08
+2401.01614,2,"GPT-4V(ision) is a Generalist Web Agent, if Grounded",cs.IR,2024-01-03,2024,agents,763,2026-12-08
+2401.05459,2,"Personal LLM Agents: Insights and Survey about the Capability, Efficiency and Security",cs.HC,2024-01-10,2024,agents,422,2026-12-08
+2401.07339,2,CodeAgent: Enhancing Code Generation with Tool-Integrated Agent Systems for Real-World Repo-level Coding Challenges,cs.SE,2024-01-14,2024,agents,443,2026-12-08
+2401.10019,3,R-Judge: Benchmarking Safety Risk Awareness for LLM Agents,cs.CL,2024-01-18,2024,agents,424,2026-12-08
+2401.13178,2,AgentBoard: An Analytical Evaluation Board of Multi-turn LLM Agents,cs.CL,2024-01-24,2024,agents,493,2026-12-08
+2401.13919,4,WebVoyager: Building an End-to-End Web Agent with Large Multimodal Models,cs.CL,2024-01-25,2024,agents,575,2026-12-08
+2401.16158,2,Mobile-Agent: Autonomous Multi-Modal Mobile Device Agent with Visual Perception,cs.CL,2024-01-29,2024,agents,395,2026-12-08
+2402.01030,4,Executable Code Actions Elicit Better LLM Agents,cs.CL,2024-02-01,2024,agents,851,2026-12-08
+2402.01622,4,TravelPlanner: A Benchmark for Real-World Planning with Language Agents,cs.CL,2024-02-02,2024,agents,561,2026-12-08
+2402.01680,2,Large Language Model based Multi-Agents: A Survey of Progress and Challenges,cs.CL,2024-01-21,2024,agents,1448,2026-12-08
+2402.02716,1,Understanding the planning of LLM agents: A survey,cs.AI,2024-02-05,2024,agents,573,2026-12-08
+2402.17753,1,Evaluating Very Long-Term Conversational Memory of LLM Agents,cs.CL,2024-02-27,2024,agents,1256,2026-12-08
+2402.18679,4,Data Interpreter: An LLM Agent For Data Science,cs.AI,2024-02-28,2024,agents,345,2026-12-08
+2403.02691,3,InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents,cs.CL,2024-03-05,2024,agents,972,2026-12-08
+2403.07718,5,WorkArena: How Capable Are Web Agents at Solving Common Knowledge Work Tasks?,cs.LG,2024-03-12,2024,agents,486,2026-12-08
+2403.10517,1,VideoAgent: Long-form Video Understanding with Large Language Model as Agent,cs.CV,2024-03-15,2024,agents,564,2026-12-08
+2403.11481,2,VideoAgent: A Memory-augmented Multimodal Agent for Video Understanding,cs.CV,2024-03-18,2024,agents,369,2026-12-08
+2403.17134,2,"RepairAgent: An Autonomous, LLM-Based Agent for Program Repair",cs.SE,2024-03-25,2024,agents,581,2026-12-08
+2404.02831,2,Empowering Biomedical Discovery with AI Agents,cs.AI,2024-04-03,2024,agents,465,2026-12-08
+2404.04834,4,"LLM-Based Multi-Agent Systems for Software Engineering: Literature Review, Vision and the Road Ahead",cs.SE,2024-04-07,2024,agents,477,2026-12-08
+2404.07738,2,ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models,cs.CL,2024-04-11,2024,agents,316,2026-12-08
+2404.07972,2,OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments,cs.AI,2024-04-11,2024,agents,1663,2026-12-08
+2404.13501,1,A Survey on the Memory Mechanism of Large Language Model based Agents,cs.AI,2024-04-21,2024,agents,970,2026-12-08
+2404.15155,3,MDAgents: An Adaptive Collaboration of LLMs for Medical Decision-Making,cs.CL,2024-04-22,2024,agents,351,2026-12-08
+2404.18231,2,From Persona to Personalization: A Survey on Role-Playing Language Agents,cs.CL,2024-04-28,2024,agents,323,2026-12-08
+2405.02957,3,Agent Hospital: A Simulacrum of Hospital with Evolvable Medical Agents,cs.AI,2024-05-05,2024,agents,352,2026-12-08
+2405.11403,1,MapCoder: Multi-Agent Code Generation for Competitive Problem Solving,cs.CL,2024-05-18,2024,agents,326,2026-12-08
+2405.15793,3,SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering,cs.SE,2024-05-06,2024,agents,2819,2026-12-08
+2406.02818,1,Chain of Agents: Large Language Models Collaborating on Long-Context Tasks,cs.CL,2024-06-04,2024,agents,354,2026-12-08
+2406.04692,1,Mixture-of-Agents Enhances Large Language Model Capabilities,cs.CL,2024-06-07,2024,agents,666,2026-12-08
+2406.07155,3,Scaling Large Language Model-based Multi-Agent Collaboration,cs.AI,2024-06-11,2024,agents,330,2026-12-08
+2406.12045,1,$τ$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains,cs.AI,2024-06-17,2024,agents,1986,2026-12-08
+2407.01489,2,Agentless: Demystifying LLM-based Software Engineering Agents,cs.SE,2024-07-01,2024,agents,621,2026-12-08
+2407.01603,3,A Review of Large Language Models and Autonomous Agents in Chemistry,cs.LG,2024-06-26,2024,agents,322,2026-12-08
+2407.12784,1,AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases,cs.LG,2024-07-17,2024,agents,680,2026-12-08
+2407.16741,3,OpenHands: An Open Platform for AI Software Developers as Generalist Agents,cs.SE,2024-07-23,2024,agents,1493,2026-12-08
+2407.18901,1,AppWorld: A Controllable World of Apps and People for Benchmarking Interactive Coding Agents,cs.SE,2024-07-26,2024,agents,603,2026-12-08
+2409.07429,1,Agent Workflow Memory,cs.CL,2024-09-11,2024,agents,554,2026-12-08
+2410.02644,4,Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents,cs.CR,2024-10-03,2024,agents,563,2026-12-08
+2410.05080,3,ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery,cs.CL,2024-10-07,2024,agents,345,2026-12-08
+2410.05243,3,Navigating the Digital World as Humans Do: Universal Visual Grounding for GUI Agents,cs.AI,2024-10-07,2024,agents,504,2026-12-08
+2410.07095,6,MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering,cs.CL,2024-10-09,2024,agents,681,2026-12-08
+2410.09024,3,AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents,cs.LG,2024-10-11,2024,agents,627,2026-12-08
+2410.10762,4,AFlow: Automating Agentic Workflow Generation,cs.AI,2024-10-14,2024,agents,593,2026-12-08
+2410.10934,2,Agent-as-a-Judge: Evaluate Agents with Agents,cs.AI,2024-10-14,2024,agents,334,2026-12-08
+2410.23218,1,OS-ATLAS: A Foundation Action Model for Generalist GUI Agents,cs.CL,2024-10-30,2024,agents,457,2026-12-08
+2411.02337,3,WebRL: Training LLM Web Agents via Self-Evolving Online Curriculum Reinforcement Learning,cs.CL,2024-11-04,2024,agents,334,2026-12-08
+2412.14161,3,TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks,cs.CL,2024-12-18,2024,agents,445,2026-12-08
+2412.14470,2,Agent-SafetyBench: Evaluating the Safety of LLM Agents,cs.CL,2024-12-19,2024,agents,382,2026-12-08
+2412.21139,2,Training Software Engineering Agents and Verifiers with SWE-Gym,cs.SE,2024-12-30,2024,agents,493,2026-12-08
+2501.04227,2,Agent Laboratory: Using LLM Agents as Research Assistants,cs.HC,2025-01-08,2025,agents,644,2026-12-08
+2501.13956,1,Zep: A Temporal Knowledge Graph Architecture for Agent Memory,cs.CL,2025-01-20,2025,agents,543,2026-12-08
+2502.04180,2,Multi-agent Architecture Search via Agentic Supernet,cs.LG,2025-02-06,2025,agents,231,2026-12-08
+2502.08691,2,AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents Advances Understanding of Human Behaviors and Society,cs.SI,2025-02-12,2025,agents,274,2026-12-08
+2502.09560,3,EmbodiedBench: Comprehensive Benchmarking Multi-modal Large Language Models for Vision-Driven Embodied Agents,cs.AI,2025-02-13,2025,agents,354,2026-12-08
+2502.12110,11,A-MEM: Agentic Memory for LLM Agents,cs.CL,2025-02-17,2025,agents,1549,2026-12-08
+2502.14847,2,Red-Teaming LLM Multi-Agent Systems via Communication Attacks,cs.CR,2025-02-20,2025,agents,175,2026-12-08
+2503.00061,2,Adaptive Attacks Break Defenses Against Indirect Prompt Injection Attacks on LLM Agents,cs.CR,2025-02-27,2025,agents,231,2026-12-08
+2503.01935,2,MultiAgentBench: Evaluating the Collaboration and Competition of LLM agents,cs.MA,2025-03-03,2025,agents,295,2026-12-08
+2503.03704,5,Memory Injection Attacks on LLM Agents via Query-Only Interaction,cs.LG,2025-03-05,2025,agents,209,2026-12-08
+2503.08026,2,In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents,cs.CL,2025-03-11,2025,agents,187,2026-12-08
+2503.09572,3,Plan-and-Act: Improving Planning of Agents for Long-Horizon Tasks,cs.CL,2025-03-12,2025,agents,267,2026-12-08
+2503.11733,2,LLM Agents for Education: Advances and Applications,cs.CY,2025-03-14,2025,agents,190,2026-12-08
+2503.13657,3,Why Do Multi-Agent LLM Systems Fail?,cs.AI,2025-03-17,2025,agents,981,2026-12-08
+2503.16416,2,Survey on Evaluation of LLM-based Agents,cs.AI,2025-03-20,2025,agents,284,2026-12-08
+2503.18666,3,AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents,cs.AI,2025-03-24,2025,agents,419,2026-12-08
+2503.21620,5,UI-R1: Enhancing Efficient Action Prediction of GUI Agents by Reinforcement Learning,cs.AI,2025-03-27,2025,agents,182,2026-12-08
+2503.22738,2,ShieldAgent: Shielding Agents via Verifiable Safety Policy Reasoning,cs.LG,2025-03-26,2025,agents,211,2026-12-08
+2504.01382,4,An Illusion of Progress? Assessing the Current State of Web Agents,cs.AI,2025-04-02,2025,agents,225,2026-12-08
+2504.03601,4,APIGen-MT: Agentic Pipeline for Multi-Turn Data Generation via Simulated Agent-Human Interplay,cs.CL,2025-04-04,2025,agents,210,2026-12-08
+2504.08066,1,The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search,cs.AI,2025-04-10,2025,agents,559,2026-12-08
+2504.10458,4,GUI-R1 : A Generalist R1-Style Vision-Language Action Model For GUI Agents,cs.CV,2025-04-14,2025,agents,269,2026-12-08
+2504.11703,3,Progent: Securing AI Agents with Privilege Control,cs.CR,2025-04-16,2025,agents,269,2026-12-08
+2504.19413,1,Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory,cs.CL,2025-04-28,2025,agents,1013,2026-12-08
+2504.19793,3,Prompt Injection Attack to Tool Selection in LLM Agents,cs.CR,2025-04-28,2025,agents,241,2026-12-08
+2504.20073,2,RAGEN: Understanding Self-Evolution in LLM Agents via Multi-Turn Reinforcement Learning,cs.LG,2025-04-24,2025,agents,462,2026-12-08
+2504.21798,2,SWE-smith: Scaling Data for Software Engineering Agents,cs.SE,2025-04-30,2025,agents,439,2026-12-08
+2505.00212,3,Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems,cs.MA,2025-04-30,2025,agents,276,2026-12-08
+2505.02279,2,"A survey of agent interoperability protocols: Model Context Protocol (MCP), Agent Communication Protocol (ACP), Agent-to-Agent Protocol (A2A), and Agent Network Protocol (ANP)",cs.AI,2025-05-04,2025,agents,199,2026-12-08
+2505.03574,1,LlamaFirewall: An open source guardrail system for building secure AI agents,cs.CR,2025-05-06,2025,agents,183,2026-12-08
+2505.10468,5,"AI Agents vs. Agentic AI: A Conceptual Taxonomy, Applications and Challenges",cs.AI,2025-05-15,2025,agents,719,2026-12-08
+2505.10978,3,Group-in-Group Policy Optimization for LLM Agent Training,cs.LG,2025-05-16,2025,agents,669,2026-12-08
+2505.16421,2,WebAgent-R1: Training Web Agents via End-to-End Multi-Turn Reinforcement Learning,cs.CL,2025-05-22,2025,agents,207,2026-12-08
+2505.20411,2,SWE-rebench: An Automated Pipeline for Task Collection and Decontaminated Evaluation of Software Engineering Agents,cs.SE,2025-05-26,2025,agents,217,2026-12-08
+2506.02153,3,Small Language Models are the Future of Agentic AI,cs.AI,2025-06-02,2025,agents,490,2026-12-08
+2506.06326,1,Memory OS of AI Agent,cs.AI,2025-05-30,2025,agents,205,2026-12-08
+2506.11763,1,DeepResearch Bench: A Comprehensive Benchmark for Deep Research Agents,cs.CL,2025-06-13,2025,agents,306,2026-12-08
+2506.13131,1,AlphaEvolve: A coding agent for scientific and algorithmic discovery,cs.AI,2025-06-16,2025,agents,1326,2026-12-08
+2506.15841,2,MEM1: Learning to Synergize Memory and Reasoning for Efficient Long-Horizon Agents,cs.CL,2025-06-18,2025,agents,300,2026-12-08
+2507.02259,2,MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent,cs.CL,2025-07-03,2025,agents,290,2026-12-08
+2507.02592,1,WebSailor: Navigating Super-human Reasoning for Web Agent,cs.CL,2025-07-03,2025,agents,260,2026-12-08
+2507.05257,4,Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions,cs.CL,2025-07-07,2025,agents,360,2026-12-08
+2507.07957,1,MIRIX: Multi-Agent Memory System for LLM-Based Agents,cs.CL,2025-07-10,2025,agents,190,2026-12-08
+2507.19849,1,Agentic Reinforced Policy Optimization,cs.LG,2025-07-26,2025,agents,175,2026-12-08
+2508.00083,2,A Survey on Code Generation with LLM-based Agents,cs.SE,2025-07-31,2025,agents,181,2026-12-08
+2508.06600,1,BrowseComp-Plus: A More Fair and Transparent Evaluation Benchmark of Deep-Research Agent,cs.CL,2025-08-08,2025,agents,263,2026-12-08
+2508.07407,2,A Comprehensive Survey of Self-Evolving AI Agents: A New Paradigm Bridging Foundation Models and Lifelong Agentic Systems,cs.AI,2025-08-10,2025,agents,240,2026-12-08
+2508.07976,4,Beyond Ten Turns: Unlocking Long-Horizon Agentic Search with Large-Scale Asynchronous RL,cs.CL,2025-08-11,2025,agents,176,2026-12-08
+2508.09123,3,OpenCUA: Open Foundations for Computer-Use Agents,cs.AI,2025-08-12,2025,agents,187,2026-12-08
+2508.19828,5,Memory-R1: Enhancing Large Language Model Agents to Manage and Utilize Memories via Reinforcement Learning,cs.CL,2025-08-27,2025,agents,272,2026-12-08
+2509.02547,5,The Landscape of Agentic Reinforcement Learning for LLMs: A Survey,cs.AI,2025-09-02,2025,agents,258,2026-12-08
+2509.25140,2,ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory,cs.AI,2025-09-29,2025,agents,392,2026-12-08
+2509.25370,1,Where LLM Agents Fail and How They can Learn From Failures,cs.AI,2025-09-29,2025,agents,184,2026-12-08
+2510.00615,3,ACON: Optimizing Context Compression for Long-horizon LLM Agents,cs.AI,2025-10-01,2025,agents,204,2026-12-08
+2510.04618,3,Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models,cs.LG,2025-10-06,2025,agents,644,2026-12-08
+2510.05179,2,Agentic Misalignment: How LLMs Could Be Insider Threats,cs.CR,2025-10-05,2025,agents,258,2026-12-08
+2510.11967,1,Scaling Long-Horizon LLM Agent via Context-Folding,cs.CL,2025-10-13,2025,agents,192,2026-12-08
+2512.08296,3,Towards a Science of Scaling Agent Systems,cs.AI,2025-12-09,2025,agents,198,2026-12-08
+2512.13564,2,Memory in the Age of AI Agents,cs.CL,2025-12-15,2025,agents,352,2026-12-08
+2601.01885,3,Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for Large Language Model Agents,cs.CL,2026-01-05,2026,agents,101,2026-12-08
+2601.02553,3,SimpleMem: Efficient Lifelong Memory for LLM Agents,cs.AI,2026-01-05,2026,agents,199,2026-12-08
+2601.05808,2,EnvScaler: Scaling Tool-Interactive Environments for LLM Agent via Programmatic Synthesis,cs.CL,2026-01-09,2026,agents,87,2026-12-08
+2601.10156,1,ToolSafe: Enhancing Tool Invocation Safety of LLM-based agents via Proactive Step-level Guardrail and Feedback,cs.CL,2026-01-15,2026,agents,110,2026-12-08
+2601.10338,1,Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale,cs.CR,2026-01-15,2026,agents,142,2026-12-08
+2601.11893,1,Taming Various Privilege Escalation in LLM-Based Agent Systems: A Mandatory Access Control Framework,cs.CR,2026-01-17,2026,agents,80,2026-12-08
+2601.17087,2,Lost in Simulation: LLM-Simulated Users are Unreliable Proxies for Human Users in Agentic Evaluations,cs.HC,2026-01-23,2026,agents,76,2026-12-08
+2601.18341,2,Agentic Much? Adoption of Coding Agents on GitHub,cs.SE,2026-01-26,2026,agents,77,2026-12-08
+2602.01869,3,Skill-Pro: Learning Reusable Skills from Experience via Non-Parametric PPO for LLM Agents,cs.AI,2026-02-02,2026,agents,72,2026-12-08
+2602.02474,3,MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents,cs.CL,2026-02-02,2026,agents,183,2026-12-08
+2602.02475,2,AgentRx: Diagnosing AI Agent Failures from Execution Trajectories,cs.AI,2026-02-02,2026,agents,91,2026-12-08
+2602.08004,1,Agent Skills: A Data-Driven Analysis of Claude Skills for Extending Large Language Model Functionality,cs.SE,2026-02-08,2026,agents,84,2026-12-08
+2602.08234,2,SkillRL: Evolving Agents via Recursive Skill-Augmented Reinforcement Learning,cs.LG,2026-02-09,2026,agents,363,2026-12-08
+2602.10090,3,Agent World Model: Infinity Synthetic Environments for Agentic Reinforcement Learning,cs.AI,2026-02-10,2026,agents,90,2026-12-08
+2602.12670,4,SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks,cs.AI,2026-02-13,2026,agents,409,2026-12-08
+2602.20156,3,Skill-Inject: Measuring Agent Vulnerability to Skill File Attacks,cs.CR,2026-02-23,2026,agents,117,2026-12-08
+2602.20867,1,SoK: Agentic Skills -- Beyond Tool Use in LLM Agents,cs.CR,2026-02-24,2026,agents,162,2026-12-08
+2602.24286,1,CUDA Agent: Large-Scale Agentic RL for High-Performance CUDA Kernel Generation,cs.LG,2026-02-27,2026,agents,81,2026-12-08
+2603.02176,1,"Organizing, Orchestrating, and Benchmarking Agent Skills at Ecosystem Scale",cs.CL,2026-03-02,2026,agents,85,2026-12-08
+2603.03329,1,AutoHarness: improving LLM agents by automatically synthesizing a code harness,cs.CL,2026-02-10,2026,agents,99,2026-12-08
+2603.08640,2,PostTrainBench: Can LLM Agents Automate LLM Post-Training?,cs.SE,2026-03-09,2026,agents,101,2026-12-08
+2603.08754,1,Hindsight Credit Assignment for Long-Horizon LLM Agents,cs.LG,2026-03-07,2026,agents,87,2026-12-08
+2603.10749,2,AttriGuard: Defeating Indirect Prompt Injection in LLM Agents via Causal Attribution of Tool Invocations,cs.CR,2026-03-11,2026,agents,75,2026-12-08
+2603.11245,2,Mind the Sim2Real Gap in User Simulation for Agentic Tasks,cs.AI,2026-03-11,2026,agents,74,2026-12-08
+2603.15401,2,SWE-Skills-Bench: Do Agent Skills Actually Help in Real-World Software Engineering?,cs.SE,2026-03-16,2026,agents,114,2026-12-08
+2603.18743,1,Memento-Skills: Let Agents Design Agents,cs.AI,2026-03-19,2026,agents,83,2026-12-08
+2603.22455,5,SkillRouter: Skill Routing for LLM Agents at Scale,cs.LG,2026-03-23,2026,agents,87,2026-12-08
+2603.25158,5,Trace2Skill: Distill Trajectory-Local Lessons into Transferable Agent Skills,cs.AI,2026-03-26,2026,agents,244,2026-12-08
+2604.01658,3,CORAL: Towards Autonomous Multi-Agent Evolution for Open-Ended Discovery,cs.AI,2026-04-02,2026,agents,76,2026-12-08
+2604.01687,3,CoEvoSkills: Self-Evolving Agent Skills via Co-Evolutionary Verification,cs.AI,2026-04-02,2026,agents,169,2026-12-08
+2604.02268,2,SKILL0: In-Context Agentic Reinforcement Learning for Skill Internalization,cs.LG,2026-04-02,2026,agents,114,2026-12-08
+2604.04323,1,How Well Do Agentic Skills Work in the Wild: Benchmarking LLM Skill Usage in Realistic Settings,cs.CL,2026-04-06,2026,agents,85,2026-12-08
+2604.04804,2,SkillX: Automatically Constructing Skill Knowledge Bases for Agents,cs.CL,2026-04-06,2026,agents,98,2026-12-08
+2604.05333,4,Graph-of-Skills: Dependency-Aware Structural Retrieval for Massive Agent Skills,cs.AI,2026-04-07,2026,agents,80,2026-12-08
+2604.06132,4,Claw-Eval: Towards Trustworthy Evaluation of Autonomous Agents,cs.AI,2026-04-07,2026,agents,79,2026-12-08
+2604.08224,1,"Externalization in LLM Agents: A Unified Review of Memory, Skills, Protocols and Harness Engineering",cs.SE,2026-04-09,2026,agents,86,2026-12-08
+2604.08377,3,SkillClaw: Let Skills Evolve Collectively with Agentic Evolver,cs.AI,2026-04-09,2026,agents,85,2026-12-08
+2604.10674,1,Skill-SD: Skill-Conditioned Self-Distillation for Multi-turn LLM Agents,cs.LG,2026-04-12,2026,agents,118,2026-12-08
+2604.18292,1,Agent-World: Scaling Real-World Environment Synthesis for Evolving General Agent Intelligence,cs.AI,2026-04-20,2026,agents,72,2026-12-08
+2604.20087,1,SkillLearnBench: Benchmarking Continual Learning Methods for Agent Skill Generation on Real-World Tasks,cs.CL,2026-04-22,2026,agents,74,2026-12-08
+2605.06527,1,STALE: Can LLM Agents Know When Their Memories Are No Longer Valid?,cs.CL,2026-05-07,2026,agents,73,2026-12-08
+2605.15155,1,Self-Distilled Agentic Reinforcement Learning,cs.LG,2026-05-14,2026,agents,73,2026-12-08
+2605.23904,2,SkillOpt: Executive Strategy for Self-Evolving Agent Skills,cs.AI,2026-05-22,2026,agents,219,2026-12-08
+2607.07946,1,"DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks",cs.SE,2026-07-08,2026,agents,127,2026-12-08
+2607.12227,4,Rethinking the Evaluation of Harness Evolution for Agents,cs.AI,2026-07-14,2026,agents,84,2026-12-08
+1611.09268,3,MS MARCO: A Human Generated MAchine Reading COmprehension Dataset,cs.CL,2016-11-28,2016,foundations,4109,2026-12-08
+1901.04085,5,Passage Re-ranking with BERT,cs.IR,2019-01-13,2019,foundations,1942,2026-12-08
+1908.10084,1,Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks,cs.CL,2019-08-27,2019,foundations,23273,2026-12-08
+2002.08909,1,REALM: Retrieval-Augmented Language Model Pre-Training,cs.CL,2020-02-10,2020,foundations,3762,2026-12-08
+2002.10957,2,MiniLM: Deep Self-Attention Distillation for Task-Agnostic Compression of Pre-Trained Transformers,cs.CL,2020-02-25,2020,foundations,3137,2026-12-08
+2004.04906,3,Dense Passage Retrieval for Open-Domain Question Answering,cs.CL,2020-04-10,2020,foundations,8242,2026-12-08
+2004.12832,2,ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT,cs.IR,2020-04-27,2020,foundations,2993,2026-12-08
+2005.11401,4,Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks,cs.CL,2020-05-22,2020,foundations,22496,2026-12-08
+2007.01282,2,Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering,cs.CL,2020-07-02,2020,foundations,2345,2026-12-08
+2104.08663,4,BEIR: A Heterogenous Benchmark for Zero-shot Evaluation of Information Retrieval Models,cs.IR,2021-04-17,2021,foundations,2414,2026-12-08
+2107.05720,1,SPLADE: Sparse Lexical and Expansion Model for First Stage Ranking,cs.IR,2021-07-12,2021,foundations,830,2026-12-08
+2112.01488,3,ColBERTv2: Effective and Efficient Retrieval via Lightweight Late Interaction,cs.IR,2021-12-02,2021,foundations,1041,2026-12-08
+2112.04426,3,Improving language models by retrieving from trillions of tokens,cs.CL,2021-12-08,2021,foundations,2099,2026-12-08
+2112.09118,4,Unsupervised Dense Information Retrieval with Contrastive Learning,cs.IR,2021-12-16,2021,foundations,1937,2026-12-08
+2201.11903,6,Chain-of-Thought Prompting Elicits Reasoning in Large Language Models,cs.CL,2022-01-28,2022,foundations,24841,2026-12-08
+2208.03299,3,Atlas: Few-shot Learning with Retrieval Augmented Language Models,cs.CL,2022-08-05,2022,foundations,1535,2026-12-08
+2210.03629,3,ReAct: Synergizing Reasoning and Acting in Language Models,cs.CL,2022-10-06,2022,foundations,14969,2026-12-08
+2210.07316,3,MTEB: Massive Text Embedding Benchmark,cs.CL,2022-10-13,2022,foundations,1231,2026-12-08
+2212.03533,2,Text Embeddings by Weakly-Supervised Contrastive Pre-training,cs.CL,2022-12-07,2022,foundations,1983,2026-12-08
+2212.10496,1,Precise Zero-Shot Dense Retrieval without Relevance Labels,cs.IR,2022-12-20,2022,foundations,1151,2026-12-08
+2212.10511,4,When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories,cs.CL,2022-12-20,2022,foundations,1773,2026-12-08
+2302.04761,1,Toolformer: Language Models Can Teach Themselves to Use Tools,cs.CL,2023-02-09,2023,foundations,7124,2026-12-08
+2303.11366,4,Reflexion: Language Agents with Verbal Reinforcement Learning,cs.AI,2023-03-20,2023,foundations,7307,2026-12-08
+2304.03442,2,Generative Agents: Interactive Simulacra of Human Behavior,cs.HC,2023-04-07,2023,foundations,6886,2026-12-08
+2304.09542,3,Is ChatGPT Good at Search? Investigating Large Language Models as Re-Ranking Agents,cs.CL,2023-04-19,2023,foundations,764,2026-12-08
+2305.06983,2,Active Retrieval Augmented Generation,cs.CL,2023-05-11,2023,foundations,1058,2026-12-08
+2305.10601,2,Tree of Thoughts: Deliberate Problem Solving with Large Language Models,cs.CL,2023-05-17,2023,foundations,5560,2026-12-08
+2305.14251,2,FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation,cs.CL,2023-05-23,2023,foundations,2139,2026-12-08
+2305.14627,2,Enabling Large Language Models to Generate Text with Citations,cs.CL,2023-05-24,2023,foundations,1071,2026-12-08
+2305.16291,2,Voyager: An Open-Ended Embodied Agent with Large Language Models,cs.AI,2023-05-25,2023,foundations,3121,2026-12-08
+2306.05685,4,Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena,cs.CL,2023-06-09,2023,foundations,14055,2026-12-08
+2307.03172,3,Lost in the Middle: How Language Models Use Long Contexts,cs.CL,2023-07-06,2023,foundations,6423,2026-12-08
+2308.03688,3,AgentBench: Evaluating LLMs as Agents,cs.AI,2023-08-07,2023,foundations,1789,2026-12-08
+2308.08155,2,AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation,cs.AI,2023-08-16,2023,foundations,3497,2026-12-08
+2308.11432,7,A Survey on Large Language Model based Autonomous Agents,cs.AI,2023-08-22,2023,foundations,4745,2026-12-08
+2309.07597,5,C-Pack: Packed Resources For General Chinese Embeddings,cs.CL,2023-09-14,2023,foundations,1333,2026-12-08
+2309.07864,3,The Rise and Potential of Large Language Model Based Agents: A Survey,cs.AI,2023-09-14,2023,foundations,2329,2026-12-08
+2309.15217,2,Ragas: Automated Evaluation of Retrieval Augmented Generation,cs.CL,2023-09-26,2023,foundations,1533,2026-12-08
+2310.06770,3,SWE-bench: Can Language Models Resolve Real-World GitHub Issues?,cs.CL,2023-10-10,2023,foundations,5369,2026-12-08
+2310.08560,2,MemGPT: Towards LLMs as Operating Systems,cs.AI,2023-10-12,2023,foundations,2061,2026-12-08
+2310.11511,1,"Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",cs.CL,2023-10-17,2023,foundations,3363,2026-12-08
+2311.05232,2,"A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions",cs.CL,2023-11-09,2023,foundations,4570,2026-12-08
+2311.09476,2,ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems,cs.CL,2023-11-16,2023,foundations,577,2026-12-08
+2312.10997,5,Retrieval-Augmented Generation for Large Language Models: A Survey,cs.CL,2023-12-18,2023,foundations,4759,2026-12-08
+2401.15884,3,Corrective Retrieval Augmented Generation,cs.CL,2024-01-29,2024,foundations,408,2026-12-08
+2401.18059,1,RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval,cs.CL,2024-01-31,2024,foundations,944,2026-12-08
+2404.16130,2,From Local to Global: A Graph RAG Approach to Query-Focused Summarization,cs.CL,2024-04-24,2024,foundations,2786,2026-12-08
+2503.09516,5,Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning,cs.CL,2025-03-12,2025,foundations,1907,2026-12-08
+2006.05405,5,Retrieval-Augmented Generation for Code Summarization via Hybrid GNN,cs.LG,2020-06-09,2020,rag,206,2026-12-08
+2007.01528,1,On-The-Fly Information Retrieval Augmentation for Language Models,cs.CL,2020-07-03,2020,rag,6,2026-12-08
+2102.04643,1,Efficient Retrieval Augmented Generation from Unstructured Knowledge for Task-Oriented Dialog,cs.CL,2021-02-09,2021,rag,56,2026-12-08
+2104.07567,1,Retrieval Augmentation Reduces Hallucination in Conversation,cs.CL,2021-04-15,2021,rag,1356,2026-12-08
+2105.09235,1,Retrieval-Augmented Transformer-XL for Close-Domain Dialog Generation,cs.CL,2021-05-19,2021,rag,19,2026-12-08
+2106.11517,1,Fine-tune the Entire RAG Architecture (including DPR retriever) for Question-Answering,cs.IR,2021-06-22,2021,rag,20,2026-12-08
+2108.11601,2,Retrieval Augmented Code Generation and Summarization,cs.SE,2021-08-26,2021,rag,326,2026-12-08
+2108.13934,2,Robust Retrieval Augmented Generation for Zero-shot Slot Filling,cs.CL,2021-08-31,2021,rag,43,2026-12-08
+2109.10410,1,RETRONLU: Retrieval Augmented Task-Oriented Semantic Parsing,cs.CL,2021-09-21,2021,rag,24,2026-12-08
+2110.08458,2,Controllable Semantic Parsing via Retrieval Augmentation,cs.CL,2021-10-16,2021,rag,51,2026-12-08
+2202.00535,2,Novelty Controlled Paraphrase Generation with Retrieval Augmented Conditional Prompt Tuning,cs.CL,2022-02-01,2022,rag,40,2026-12-08
+2202.01110,2,A Survey on Retrieval-Augmented Text Generation,cs.CL,2022-02-02,2022,rag,320,2026-12-08
+2203.02700,3,RACE: Retrieval-Augmented Commit Message Generation,cs.SE,2022-03-05,2022,rag,79,2026-12-08
+2203.07722,1,ReACC: A Retrieval-Augmented Code Completion Framework,cs.SE,2022-03-15,2022,rag,244,2026-12-08
+2203.16714,1,End-to-End Table Question Answering via Retrieval-Augmented Generation,cs.CL,2022-03-30,2022,rag,26,2026-12-08
+2204.07937,2,Unsupervised Cross-Task Generalization via Retrieval Augmentation,cs.CL,2022-04-17,2022,rag,56,2026-12-08
+2205.10471,2,Retrieval-Augmented Multilingual Keyphrase Generation with Retriever-Generator Iterative Training,cs.CL,2022-05-21,2022,rag,29,2026-12-08
+2205.14704,5,Decoupling Knowledge from Memorization: Retrieval-augmented Prompt Learning,cs.CL,2022-05-29,2022,rag,69,2026-12-08
+2206.13325,1,BashExplainer: Retrieval-Augmented Bash Code Comment Generation based on Fine-tuned CodeBERT,cs.SE,2022-06-27,2022,rag,41,2026-12-08
+2207.03030,1,Multi-Task Retrieval-Augmented Text Generation with Relevance Sampling,cs.CL,2022-07-07,2022,rag,14,2026-12-08
+2209.01646,3,SCL-RAI: Span-based Contrastive Learning with Retrieval Augmented Inference for Unlabeled Entity Problem in NER,cs.CL,2022-09-04,2022,rag,16,2026-12-08
+2209.14290,1,FiD-Light: Efficient and Effective Retrieval-Augmented Text Generation,cs.CL,2022-09-28,2022,rag,121,2026-12-08
+2210.02627,1,Improving the Domain Adaptation of Retrieval Augmented Generation (RAG) Models for Open Domain Question Answering,cs.CL,2022-10-06,2022,rag,423,2026-12-08
+2210.02928,2,MuRAG: Multimodal Retrieval-Augmented Generator for Open Question Answering over Images and Text,cs.CL,2022-10-06,2022,rag,397,2026-12-08
+2210.03809,2,Retrieval Augmented Visual Question Answering with Outside Knowledge,cs.CL,2022-10-07,2022,rag,162,2026-12-08
+2210.05047,1,Improving Retrieval Augmented Neural Machine Translation by Controlling Source and Fuzzy-Match Interactions,cs.CL,2022-10-10,2022,rag,15,2026-12-08
+2210.12777,4,Retrieval-Augmented and Knowledge-Grounded Language Models for Faithful Clinical Medicine,cs.CL,2022-10-23,2022,rag,6,2026-12-08
+2210.12887,1,Retrieval Augmentation for Commonsense Reasoning: A Unified Approach,cs.CL,2022-10-23,2022,rag,27,2026-12-08
+2210.13693,1,XRICL: Cross-lingual Retrieval-Augmented In-Context Learning for Cross-lingual Text-to-SQL Semantic Parsing,cs.CL,2022-10-25,2022,rag,63,2026-12-08
+2210.15718,1,QUILL: Query Intent with Large Language Models using Retrieval Augmentation and Multi-stage Distillation,cs.CL,2022-10-27,2022,rag,30,2026-12-08
+2211.03818,2,Retrieval augmentation of large language models for lay language generation,cs.CL,2022-11-07,2022,rag,93,2026-12-08
+2211.07067,1,Retrieval-Augmented Generative Question Answering for Event Argument Extraction,cs.CL,2022-11-14,2022,rag,62,2026-12-08
+2212.05221,2,REVEAL: Retrieval-Augmented Visual-Language Pre-Training with Multi-Source Multimodal Knowledge Memory,cs.CV,2022-12-10,2022,rag,212,2026-12-08
+2212.09651,4,Cross-Lingual Retrieval Augmented Prompt for Low-Resource Languages,cs.CL,2022-12-19,2022,rag,31,2026-12-08
+2301.12652,4,REPLUG: Retrieval-Augmented Black-Box Language Models,cs.CL,2023-01-30,2023,rag,1220,2026-12-08
+2302.00083,3,In-Context Retrieval-Augmented Language Models,cs.CL,2023-01-31,2023,rag,1228,2026-12-08
+2303.00534,1,RAMM: Retrieval-augmented Biomedical Visual Question Answering with Multi-modal Pre-training,cs.CV,2023-03-01,2023,rag,74,2026-12-08
+2303.01229,2,Almanac: Retrieval-Augmented Language Models for Clinical Medicine,cs.CL,2023-03-01,2023,rag,346,2026-12-08
+2305.01579,3,Why So Gullible? Enhancing the Robustness of Retrieval-Augmented Models against Counterfactual Noise,cs.CL,2023-05-02,2023,rag,73,2026-12-08
+2305.02437,3,Lift Yourself Up: Retrieval-augmented Text Generation with Self Memory,cs.CL,2023-05-03,2023,rag,182,2026-12-08
+2305.03660,1,Retrieval Augmented Chest X-Ray Report Generation using OpenAI GPT models,cs.CL,2023-05-05,2023,rag,83,2026-12-08
+2305.14283,3,Query Rewriting for Retrieval-Augmented Large Language Models,cs.CL,2023-05-23,2023,rag,350,2026-12-08
+2305.15294,2,Enhancing Retrieval-Augmented Large Language Models with Iterative Retrieval-Generation Synergy,cs.CL,2023-05-24,2023,rag,656,2026-12-08
+2305.17116,2,Improving accuracy of GPT-3/4 results on biomedical data using a retrieval-augmented language model,cs.CL,2023-05-26,2023,rag,59,2026-12-08
+2305.17653,1,Prompt-Guided Retrieval Augmentation for Non-Knowledge-Intensive Tasks,cs.CL,2023-05-28,2023,rag,36,2026-12-08
+2306.05212,1,RETA-LLM: A Retrieval-Augmented Large Language Model Toolkit,cs.IR,2023-06-08,2023,rag,65,2026-12-08
+2306.07193,1,Weakly-Supervised Scientific Document Classification via Retrieval-Augmented Multi-Stage Training,cs.CL,2023-06-12,2023,rag,26,2026-12-08
+2306.15626,2,LeanDojo: Theorem Proving with Retrieval-Augmented Language Models,cs.LG,2023-06-27,2023,rag,693,2026-12-08
+2307.04642,2,TRAQ: Trustworthy Retrieval Augmented Question Answering via Conformal Prediction,cs.CL,2023-07-07,2023,rag,43,2026-12-08
+2307.05074,2,Retrieval-augmented GPT-3.5-based Text-to-SQL Framework with Sample-aware Prompting and Dynamic Revision Chain,cs.IR,2023-07-11,2023,rag,34,2026-12-08
+2307.11019,3,Investigating the Factual Knowledge Boundary of Large Language Models with Retrieval Augmentation,cs.CL,2023-07-20,2023,rag,221,2026-12-08
+2308.07922,3,RAVEN: In-Context Learning with Retrieval-Augmented Encoder-Decoder Language Models,cs.CL,2023-08-15,2023,rag,48,2026-12-08
+2309.01431,2,Benchmarking Large Language Models in Retrieval-Augmented Generation,cs.CL,2023-09-04,2023,rag,796,2026-12-08
+2309.06057,1,RAP-Gen: Retrieval-Augmented Patch Generation with CodeT5 for Automatic Program Repair,cs.SE,2023-09-12,2023,rag,154,2026-12-08
+2309.16035,3,MKRAG: Medical Knowledge Retrieval Augmented Generation for Medical Question Answering,cs.CL,2023-09-27,2023,rag,66,2026-12-08
+2309.17050,1,Interpretable Long-Form Legal Question Answering with Retrieval-Augmented Large Language Models,cs.CL,2023-09-29,2023,rag,138,2026-12-08
+2309.17133,2,Fine-grained Late-interaction Multi-modal Retrieval for Retrieval Augmented Visual Question Answering,cs.CL,2023-09-29,2023,rag,118,2026-12-08
+2310.01352,4,RA-DIT: Retrieval-Augmented Dual Instruction Tuning,cs.CL,2023-10-02,2023,rag,284,2026-12-08
+2310.01558,2,Making Retrieval-Augmented Language Models Robust to Irrelevant Context,cs.CL,2023-10-02,2023,rag,567,2026-12-08
+2310.03184,2,Retrieval-augmented Generation to Improve Math Question-Answering: Trade-offs Between Groundedness and Human Preference,cs.CL,2023-10-04,2023,rag,101,2026-12-08
+2310.04027,2,Enhancing Financial Sentiment Analysis via Retrieval Augmented Large Language Models,cs.CL,2023-10-06,2023,rag,229,2026-12-08
+2310.04408,1,RECOMP: Improving Retrieval-Augmented LMs with Compression and Selective Augmentation,cs.CL,2023-10-06,2023,rag,358,2026-12-08
+2310.05002,1,Self-Knowledge Guided Retrieval Augmentation for Large Language Models,cs.CL,2023-10-08,2023,rag,125,2026-12-08
+2310.05388,2,GROVE: A Retrieval-augmented Complex Story Generation Framework with A Forest of Evidence,cs.CL,2023-10-09,2023,rag,28,2026-12-08
+2310.07081,2,Crossing the Threshold: Idiomatic Machine Translation through Retrieval Augmentation and Loss Weighting,cs.CL,2023-10-10,2023,rag,25,2026-12-08
+2310.07554,3,A Multi-Task Embedder For Retrieval Augmented LLMs,cs.IR,2023-10-11,2023,rag,104,2026-12-08
+2310.07589,1,Goodtriever: Adaptive Toxicity Mitigation with Retrieval-augmented Models,cs.AI,2023-10-11,2023,rag,35,2026-12-08
+2310.07713,3,InstructRetro: Instruction Tuning post Retrieval-Augmented Pretraining,cs.CL,2023-10-11,2023,rag,86,2026-12-08
+2310.09949,4,Chameleon: a Heterogeneous and Disaggregated Accelerator System for Retrieval-Augmented Language Models,cs.LG,2023-10-15,2023,rag,70,2026-12-08
+2310.12150,2,Understanding Retrieval Augmentation for Long-Form Question Answering,cs.CL,2023-10-18,2023,rag,57,2026-12-08
+2310.12516,2,ReEval: Automatic Hallucination Evaluation for Retrieval-Augmented Large Language Models via Transferable Adversarial Attacks,cs.CL,2023-10-19,2023,rag,39,2026-12-08
+2310.13848,2,FABULA: Intelligence Report Generation Using Retrieval-Augmented Narrative Construction,cs.IR,2023-10-20,2023,rag,24,2026-12-08
+2310.14503,1,Diversify Question Generation with Retrieval-Augmented Style Transfer,cs.CL,2023-10-23,2023,rag,24,2026-12-08
+2310.14696,1,Tree of Clarifications: Answering Ambiguous Questions with Retrieval-Augmented Large Language Models,cs.CL,2023-10-23,2023,rag,69,2026-12-08
+2310.15556,2,TCRA-LLM: Token Compression Retrieval Augmented Large Language Model for Inference Cost Reduction,cs.CL,2023-10-24,2023,rag,65,2026-12-08
+2310.16146,1,Clinfo.ai: An Open-Source Retrieval-Augmented Large Language Model System for Answering Medical Questions using Scientific Literature,cs.IR,2023-10-24,2023,rag,78,2026-12-08
+2310.20158,1,GAR-meets-RAG Paradigm for Zero-Shot Information Retrieval,cs.CL,2023-10-31,2023,rag,33,2026-12-08
+2311.02597,1,FloodBrain: Flood Disaster Reporting by Web-based Retrieval Augmented Generation with an LLM,cs.AI,2023-11-05,2023,rag,31,2026-12-08
+2311.02962,1,Retrieval-Augmented Code Generation for Universal Information Extraction,cs.AI,2023-11-06,2023,rag,71,2026-12-08
+2311.05261,1,RAGLog: Log Anomaly Detection using Retrieval Augmented Generation,cs.CR,2023-11-09,2023,rag,61,2026-12-08
+2311.06595,3,From Classification to Generation: Insights into Crosslingual Retrieval Augmented ICL,cs.CL,2023-11-11,2023,rag,29,2026-12-08
+2311.08377,1,Learning to Filter Context for Retrieval-Augmented Generation,cs.CL,2023-11-14,2023,rag,98,2026-12-08
+2311.09210,2,Chain-of-Note: Enhancing Robustness in Retrieval-Augmented Language Models,cs.CL,2023-11-15,2023,rag,278,2026-12-08
+2311.11551,1,Adapt in Contexts: Retrieval-Augmented Domain Adaptation via In-Context Learning,cs.CL,2023-11-20,2023,rag,33,2026-12-08
+2311.17696,7,How to Build an Adaptive AI Tutor for Any Course Using Knowledge Graph-Enhanced Retrieval-Augmented Generation (KG-RAG),cs.CL,2023-11-29,2023,rag,35,2026-12-08
+2312.07559,2,PaperQA: Retrieval-Augmented Generative Agent for Scientific Research,cs.CL,2023-12-08,2023,rag,252,2026-12-08
+2312.10904,2,Dynamic Retrieval Augmented Generation of Ontologies using Artificial Intelligence (DRAGON-AI),cs.AI,2023-12-18,2023,rag,92,2026-12-08
+2401.00280,3,Advancing TTP Analysis: Harnessing the Power of Large Language Models with Retrieval Augmented Generation,cs.CR,2023-12-30,2023,rag,29,2026-12-08
+2401.00396,2,RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models,cs.CL,2023-12-31,2023,rag,553,2026-12-08
+2401.05856,1,Seven Failure Points When Engineering a Retrieval Augmented Generation System,cs.SE,2024-01-11,2024,rag,375,2026-12-08
+2401.08406,3,"RAG vs Fine-tuning: Pipelines, Tradeoffs, and a Case Study on Agriculture",cs.CL,2024-01-16,2024,rag,183,2026-12-08
+2401.11391,1,Interactive AI with Retrieval-Augmented Generation for Next Generation Networking,cs.NI,2024-01-21,2024,rag,200,2026-12-08
+2401.14887,4,The Power of Noise: Redefining Retrieval for RAG Systems,cs.IR,2024-01-26,2024,rag,595,2026-12-08
+2401.15269,3,Improving Medical Reasoning through Retrieval and Self-Reflection with Retrieval-Augmented Large Language Models,cs.CL,2024-01-27,2024,rag,154,2026-12-08
+2401.15391,1,MultiHop-RAG: Benchmarking Retrieval-Augmented Generation for Multi-Hop Queries,cs.CL,2024-01-27,2024,rag,381,2026-12-08
+2401.17043,3,CRUD-RAG: A Comprehensive Chinese Benchmark for Retrieval-Augmented Generation of Large Language Models,cs.CL,2024-01-30,2024,rag,163,2026-12-08
+2402.03367,2,RAG-Fusion: a New Take on Retrieval-Augmented Generation,cs.IR,2024-01-31,2024,rag,143,2026-12-08
+2402.07630,3,G-Retriever: Retrieval-Augmented Generation for Textual Graph Understanding and Question Answering,cs.LG,2024-02-12,2024,rag,460,2026-12-08
+2402.07867,3,PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models,cs.CR,2024-02-12,2024,rag,463,2026-12-08
+2402.13178,2,Benchmarking Retrieval-Augmented Generation for Medicine,cs.CL,2024-02-20,2024,rag,782,2026-12-08
+2402.14409,1,Tug-of-War Between Knowledge: Exploring and Resolving Knowledge Conflicts in Retrieval-Augmented Language Models,cs.CL,2024-02-22,2024,rag,150,2026-12-08
+2402.16893,1,The Good and The Bad: Exploring Privacy Issues in Retrieval-Augmented Generation (RAG),cs.CR,2024-02-23,2024,rag,304,2026-12-08
+2402.19473,6,Retrieval-Augmented Generation for AI-Generated Content: A Survey,cs.CV,2024-02-29,2024,rag,847,2026-12-08
+2403.01432,5,Fine Tuning vs. Retrieval Augmented Generation for Less Popular Knowledge,cs.CL,2024-03-03,2024,rag,151,2026-12-08
+2403.10131,2,RAFT: Adapting Language Model to Domain Specific RAG,cs.CL,2024-03-15,2024,rag,448,2026-12-08
+2403.10446,1,Enhancing LLM Factual Accuracy with RAG to Counter Hallucinations: A Case Study on Domain-Specific Queries in Private Knowledge-Bases,cs.CL,2024-03-15,2024,rag,156,2026-12-08
+2403.14403,2,Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity,cs.CL,2024-03-21,2024,rag,924,2026-12-08
+2404.00610,1,RQ-RAG: Learning to Refine Queries for Retrieval Augmented Generation,cs.CL,2024-03-31,2024,rag,229,2026-12-08
+2404.04302,1,CBR-RAG: Case-Based Reasoning for Retrieval Augmented Generation in LLMs for Legal Question Answering,cs.CL,2024-04-04,2024,rag,181,2026-12-08
+2404.05970,1,Optimization Methods for Personalizing Large Language Models through Retrieval Augmentation,cs.CL,2024-04-09,2024,rag,170,2026-12-08
+2404.07220,2,Blended RAG: Improving RAG (Retriever-Augmented Generation) Accuracy with Semantic Search and Hybrid Query-Based Retrievers,cs.IR,2024-03-22,2024,rag,227,2026-12-08
+2404.08189,1,Reducing hallucination in structured outputs via Retrieval-Augmented Generation,cs.LG,2024-04-12,2024,rag,247,2026-12-08
+2404.12457,2,RAGCache: Efficient Knowledge Caching for Retrieval-Augmented Generation,cs.DC,2024-04-18,2024,rag,189,2026-12-08
+2404.13781,1,Evaluating Retrieval Quality in Retrieval-Augmented Generation,cs.CL,2024-04-21,2024,rag,260,2026-12-08
+2404.15406,2,Wiki-LLaVA: Hierarchical Retrieval-Augmented Generation for Multimodal LLMs,cs.CV,2024-04-23,2024,rag,144,2026-12-08
+2404.17723,2,Retrieval-Augmented Generation with Knowledge Graphs for Customer Service Question Answering,cs.IR,2024-04-26,2024,rag,295,2026-12-08
+2405.02580,2,PropertyGPT: LLM-driven Formal Verification of Smart Contracts through Retrieval-Augmented Property Generation,cs.SE,2024-05-04,2024,rag,168,2026-12-08
+2405.07437,2,Evaluation of Retrieval-Augmented Generation: A Survey,cs.CL,2024-05-13,2024,rag,377,2026-12-08
+2405.13576,2,FlashRAG: A Modular Toolkit for Efficient Retrieval-Augmented Generation Research,cs.CL,2024-05-22,2024,rag,280,2026-12-08
+2405.13792,2,xRAG: Extreme Context Compression for Retrieval-augmented Generation with One Token,cs.CL,2024-05-22,2024,rag,186,2026-12-08
+2405.14831,3,HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models,cs.CL,2024-05-23,2024,rag,533,2026-12-08
+2405.15556,2,Certifiably Robust RAG against Retrieval Corruption,cs.LG,2024-05-24,2024,rag,221,2026-12-08
+2405.16444,3,CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion,cs.LG,2024-05-26,2024,rag,415,2026-12-08
+2405.16506,3,GRAG: Graph Retrieval-Augmented Generation,cs.LG,2024-05-26,2024,rag,205,2026-12-08
+2405.20139,1,GNN-RAG: Graph Neural Retrieval for Large Language Model Reasoning,cs.CL,2024-05-30,2024,rag,194,2026-12-08
+2406.04744,2,CRAG -- Comprehensive RAG Benchmark,cs.CL,2024-06-07,2024,rag,178,2026-12-08
+2406.05870,4,Machine Against the RAG: Jamming Retrieval-Augmented Generation with Blocker Documents,cs.CR,2024-06-09,2024,rag,153,2026-12-08
+2406.11147,3,Vul-RAG: Enhancing LLM-based Vulnerability Detection via Knowledge-level RAG,cs.SE,2024-06-17,2024,rag,205,2026-12-08
+2406.13629,3,InstructRAG: Instructing Retrieval-Augmented Generation via Self-Synthesized Rationales,cs.CL,2024-06-19,2024,rag,154,2026-12-08
+2406.14497,2,CodeRAG-Bench: Can Retrieval Augment Code Generation?,cs.SE,2024-06-20,2024,rag,168,2026-12-08
+2406.15319,3,LongRAG: Enhancing Retrieval-Augmented Generation with Long-context LLMs,cs.CL,2024-06-21,2024,rag,167,2026-12-08
+2407.01219,1,Searching for Best Practices in Retrieval-Augmented Generation,cs.CL,2024-07-01,2024,rag,243,2026-12-08
+2407.02485,1,RankRAG: Unifying Context Ranking with Retrieval-Augmented Generation in LLMs,cs.CL,2024-07-02,2024,rag,372,2026-12-08
+2407.11005,2,RAGBench: Explainable Benchmark for Retrieval-Augmented Generation Systems,cs.CL,2024-06-25,2024,rag,175,2026-12-08
+2407.16833,2,Retrieval Augmented Generation or Long-Context LLMs? A Comprehensive Study and Hybrid Approach,cs.CL,2024-07-23,2024,rag,211,2026-12-08
+2408.00727,3,Improving Retrieval-Augmented Generation in Medicine with Iterative Follow-up Questions,cs.CL,2024-08-01,2024,rag,159,2026-12-08
+2408.04187,2,Medical Graph RAG: Towards Safe Medical Large Language Model via Graph Retrieval-Augmented Generation,cs.CV,2024-08-08,2024,rag,200,2026-12-08
+2408.04948,1,HybridRAG: Integrating Knowledge Graphs and Vector Retrieval Augmented Generation for Efficient Information Extraction,cs.CL,2024-08-09,2024,rag,275,2026-12-08
+2408.08067,2,RAGChecker: A Fine-grained Framework for Diagnosing Retrieval-Augmented Generation,cs.CL,2024-08-15,2024,rag,147,2026-12-08
+2408.08921,2,Graph Retrieval-Augmented Generation: A Survey,cs.AI,2024-08-15,2024,rag,788,2026-12-08
+2408.10343,1,LegalBench-RAG: A Benchmark for Retrieval-Augmented Generation in the Legal Domain,cs.AI,2024-08-19,2024,rag,223,2026-12-08
+2409.05591,3,MemoRAG: Boosting Long Context Processing with Global Memory-Enhanced Retrieval Augmentation,cs.CL,2024-09-09,2024,rag,186,2026-12-08
+2409.10102,2,Trustworthiness in Retrieval-Augmented Generation Systems: A Survey,cs.IR,2024-09-16,2024,rag,149,2026-12-08
+2409.12941,3,"Fact, Fetch, and Reason: A Unified Evaluation of Retrieval-Augmented Generation",cs.CL,2024-09-19,2024,rag,230,2026-12-08
+2410.05779,3,LightRAG: Simple and Fast Retrieval-Augmented Generation,cs.IR,2024-10-08,2024,rag,674,2026-12-08
+2410.05983,1,Long-Context LLMs Meet RAG: Overcoming Challenges for Long Inputs in RAG,cs.CL,2024-10-08,2024,rag,200,2026-12-08
+2410.10594,2,VisRAG: Vision-based Retrieval-augmented Generation on Multi-modality Documents,cs.IR,2024-10-14,2024,rag,387,2026-12-08
+2410.11414,2,ReDeEP: Detecting Hallucination in Retrieval-Augmented Generation via Mechanistic Interpretability,cs.CL,2024-10-15,2024,rag,159,2026-12-08
+2410.13085,2,MMed-RAG: Versatile Multimodal RAG System for Medical Vision Language Models,cs.LG,2024-10-16,2024,rag,178,2026-12-08
+2410.20724,4,Simple Is Effective: The Roles of Graphs and Large Language Models in Knowledge-Graph-Based Retrieval-Augmented Generation,cs.CL,2024-10-28,2024,rag,146,2026-12-08
+2411.04952,1,M3DocRAG: Multi-modal Retrieval is What You Need for Multi-page Multi-document Understanding,cs.CV,2024-11-07,2024,rag,169,2026-12-08
+2411.06037,3,Sufficient Context: A New Lens on Retrieval Augmented Generation Systems,cs.CL,2024-11-09,2024,rag,176,2026-12-08
+2411.13093,4,Video-RAG: Visually-aligned Retrieval-Augmented Long Video Comprehension,cs.CV,2024-11-20,2024,rag,197,2026-12-08
+2501.00879,3,TrustRAG: Enhancing Robustness and Trustworthiness in Retrieval-Augmented Generation,cs.CL,2025-01-01,2025,rag,67,2026-12-08
+2501.02226,2,Knowledge Graph Retrieval-Augmented Generation for LLM-based Recommendation,cs.IR,2025-01-04,2025,rag,157,2026-12-08
+2501.02702,1,QuIM-RAG: Advancing Retrieval-Augmented Generation with Inverted Question Matching for Enhanced QA Performance,cs.CL,2025-01-06,2025,rag,58,2026-12-08
+2501.03468,1,MTRAG: A Multi-Turn Conversational Benchmark for Evaluating Retrieval-Augmented Generation Systems,cs.CL,2025-01-07,2025,rag,110,2026-12-08
+2501.05874,3,VideoRAG: Retrieval-Augmented Generation over Video Corpus,cs.CV,2025-01-10,2025,rag,101,2026-12-08
+2501.07391,1,Enhancing Retrieval-Augmented Generation: A Study of Best Practices,cs.CL,2025-01-13,2025,rag,68,2026-12-08
+2501.09136,4,Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG,cs.AI,2025-01-15,2025,rag,528,2026-12-08
+2501.11759,1,Poison-RAG: Adversarial Data Poisoning Attacks on Retrieval-Augmented Generation in Recommender Systems,cs.IR,2025-01-20,2025,rag,62,2026-12-08
+2501.13742,1,An Empirical Study of Retrieval-Augmented Code Generation: Challenges and Opportunities,cs.SE,2025-01-23,2025,rag,66,2026-12-08
+2501.14342,3,Chain-of-Retrieval Augmented Generation,cs.IR,2025-01-24,2025,rag,71,2026-12-08
+2501.15228,2,Improving Retrieval-Augmented Generation through Multi-Agent Reinforcement Learning,cs.CL,2025-01-25,2025,rag,58,2026-12-08
+2501.15915,1,Parametric Retrieval Augmented Generation,cs.CL,2025-01-27,2025,rag,74,2026-12-08
+2501.18636,2,SafeRAG: Benchmarking Security in Retrieval-Augmented Generation of Large Language Model,cs.CR,2025-01-28,2025,rag,62,2026-12-08
+2502.01113,3,GFM-RAG: Graph Foundation Model for Retrieval Augmented Generation,cs.IR,2025-02-03,2025,rag,69,2026-12-08
+2502.01386,3,Topic-FlipRAG: Topic-Orientated Adversarial Opinion Manipulation Attacks to Retrieval-Augmented Generation Models,cs.CL,2025-02-03,2025,rag,45,2026-12-08
+2502.01549,1,VideoRAG: Retrieval-Augmented Generation with Extreme Long-Context Videos,cs.IR,2025-02-03,2025,rag,112,2026-12-08
+2502.04413,2,MedRAG: Enhancing Retrieval-augmented Generation with Knowledge Graph-Elicited Reasoning for Healthcare Copilot,cs.CL,2025-02-06,2025,rag,240,2026-12-08
+2502.06864,1,Knowledge Graph-Guided Retrieval Augmented Generation,cs.CL,2025-02-08,2025,rag,198,2026-12-08
+2502.08826,3,Ask in Any Modality: A Comprehensive Survey on Multimodal Retrieval-Augmented Generation,cs.CL,2025-02-12,2025,rag,114,2026-12-08
+2502.09891,4,ArchRAG: Attributed Community-based Hierarchical Retrieval-Augmented Generation,cs.IR,2025-02-14,2025,rag,46,2026-12-08
+2502.11371,4,RAG vs. GraphRAG: A Systematic Evaluation and Key Insights,cs.IR,2025-02-17,2025,rag,134,2026-12-08
+2502.12342,1,REAL-MM-RAG: A Real-World Multi-Modal Retrieval Benchmark,cs.IR,2025-02-17,2025,rag,64,2026-12-08
+2502.12442,2,HopRAG: Multi-Hop Reasoning for Logic-Aware Retrieval-Augmented Generation,cs.IR,2025-02-18,2025,rag,58,2026-12-08
+2502.12586,1,G-Refer: Graph Retrieval-Augmented Large Language Model for Explainable Recommendation,cs.IR,2025-02-18,2025,rag,84,2026-12-08
+2502.14802,2,From RAG to Memory: Non-Parametric Continual Learning for Large Language Models,cs.CL,2025-02-20,2025,rag,341,2026-12-08
+2502.14902,2,PathRAG: Pruning Graph-based Retrieval Augmented Generation with Relational Paths,cs.CL,2025-02-18,2025,rag,119,2026-12-08
+2502.15734,1,Cache-Craft: Managing Chunk-Caches for Efficient Retrieval-Augmented Generation,cs.DC,2025-02-05,2025,rag,69,2026-12-08
+2502.17125,1,LettuceDetect: A Hallucination Detection Framework for RAG Applications,cs.CL,2025-02-24,2025,rag,58,2026-12-08
+2502.18017,2,ViDoRAG: Visual Document Retrieval-Augmented Generation via Dynamic Iterative Reasoning Agents,cs.CV,2025-02-25,2025,rag,110,2026-12-08
+2502.20640,1,LexRAG: Benchmarking Retrieval-Augmented Generation in Multi-Turn Legal Consultation Conversation,cs.CL,2025-02-28,2025,rag,52,2026-12-08
+2503.04338,2,In-depth Analysis of Graph-based RAG in a Unified Framework,cs.IR,2025-03-06,2025,rag,86,2026-12-08
+2503.10150,3,Retrieval-Augmented Generation with Hierarchical Knowledge,cs.CL,2025-03-13,2025,rag,78,2026-12-08
+2503.14649,2,RAGO: Systematic Performance Optimization for Retrieval-Augmented Generation Serving,cs.IR,2025-03-18,2025,rag,67,2026-12-08
+2503.21322,3,HyperGraphRAG: Retrieval-Augmented Generation via Hypergraph-Structured Knowledge Representation,cs.AI,2025-03-27,2025,rag,121,2026-12-08
+2504.03957,2,Practical Poisoning Attacks against Retrieval-Augmented Generation,cs.CR,2025-04-04,2025,rag,50,2026-12-08
+2504.07717,3,PR-Attack: Coordinated Prompt-RAG Attacks on Retrieval-Augmented Generation in Large Language Models via Bilevel Optimization,cs.CR,2025-04-10,2025,rag,47,2026-12-08
+2504.08893,1,Knowledge Graph-extended Retrieval Augmented Generation for Question Answering,cs.LG,2025-04-11,2025,rag,75,2026-12-08
+2504.09795,1,VDocRAG: Retrieval-Augmented Generation over Visually-Rich Documents,cs.CL,2025-04-14,2025,rag,109,2026-12-08
+2504.10147,1,A Survey of Personalization: From RAG to Agent,cs.IR,2025-04-14,2025,rag,55,2026-12-08
+2504.12330,1,HM-RAG: Hierarchical Multi-Agent Multimodal Retrieval Augmented Generation,cs.CL,2025-04-13,2025,rag,77,2026-12-08
+2504.13079,2,Retrieval-Augmented Generation with Conflicting Evidence,cs.CL,2025-04-17,2025,rag,113,2026-12-08
+2504.15068,1,The Great Nugget Recall: Automating Fact Extraction and RAG Evaluation with Large Language Models,cs.IR,2025-04-21,2025,rag,60,2026-12-08
+2504.18041,1,RAG LLMs are Not Safer: A Safety Analysis of Retrieval-Augmented Generation for Large Language Models,cs.CL,2025-04-25,2025,rag,49,2026-12-08
+2504.21668,2,Traceback of Poisoning Attacks to Retrieval-Augmented Generation,cs.CR,2025-04-30,2025,rag,61,2026-12-08
+2505.03275,1,RAG-MCP: Mitigating Prompt Bloat in LLM Tool Selection via Retrieval-Augmented Generation,cs.AI,2025-05-06,2025,rag,48,2026-12-08
+2505.06914,1,The Distracting Effect: Understanding Irrelevant Passages in RAG,cs.CL,2025-05-11,2025,rag,73,2026-12-08
+2505.07891,2,TrumorGPT: Graph-Based Retrieval-Augmented Large Language Model for Fact-Checking,cs.CL,2025-05-11,2025,rag,69,2026-12-08
+2505.11548,4,One Shot Dominance: Knowledge Poisoning Attack on Retrieval-Augmented Generation Systems,cs.CR,2025-05-15,2025,rag,48,2026-12-08
+2505.14069,3,Process vs. Outcome Reward: Which is Better for Agentic RAG Reinforcement Learning,cs.IR,2025-05-20,2025,rag,98,2026-12-08
+2505.16470,2,Benchmarking Retrieval-Augmented Multimodal Generation for Document Question Answering,cs.IR,2025-05-22,2025,rag,66,2026-12-08
+2505.18581,1,Removal of Hallucination on Hallucination: Debate-Augmented RAG,cs.CL,2025-05-24,2025,rag,59,2026-12-08
+2505.20096,2,MA-RAG: Multi-Agent Retrieval-Augmented Generation via Collaborative Chain-of-Thought Reasoning,cs.CL,2025-05-26,2025,rag,59,2026-12-08
+2506.05690,3,When to use Graphs in RAG: A Comprehensive Analysis for Graph Retrieval-Augmented Generation,cs.CL,2025-06-06,2025,rag,72,2026-12-08
+2506.08938,2,FaithfulRAG: Fact-Level Conflict Modeling for Context-Faithful Retrieval-Augmented Generation,cs.CL,2025-06-10,2025,rag,56,2026-12-08
+2506.10380,2,TableRAG: A Retrieval Augmented Generation Framework for Heterogeneous Document Reasoning,cs.CL,2025-06-12,2025,rag,52,2026-12-08
+2507.02424,2,CyberRAG: An Agentic RAG cyber attack classification and reporting tool,cs.CR,2025-07-03,2025,rag,51,2026-12-08
+2507.21892,2,Graph-R1: Towards Agentic GraphRAG Framework via End-to-end Reinforcement Learning,cs.CL,2025-07-29,2025,rag,74,2026-12-08
+2508.06105,2,You Don't Need Pre-built Graphs for RAG: Retrieval Augmented Generation with Adaptive Reasoning Structures,cs.CL,2025-08-08,2025,rag,46,2026-12-08
+2508.06401,3,"A Systematic Literature Review of Retrieval-Augmented Generation: Techniques, Metrics, and Challenges",cs.DL,2025-08-08,2025,rag,102,2026-12-08
+2510.10114,4,LinearRAG: Linear Graph Retrieval Augmented Generation on Large-scale Corpora,cs.CL,2025-10-11,2025,rag,85,2026-12-08
+2601.02993,4,Stable-RAG: Mitigating Retrieval-Permutation-Induced Hallucinations in Retrieval-Augmented Generation,cs.CL,2026-01-06,2026,rag,10,2026-12-08
+2601.03979,1,SoK: Privacy Risks and Mitigations in Retrieval-Augmented Generation Systems,cs.CR,2026-01-07,2026,rag,15,2026-12-08
+2601.04568,2,Neurosymbolic Retrievers for Retrieval-augmented Generation,cs.AI,2026-01-08,2026,rag,13,2026-12-08
+2601.06842,1,Seeing through the Conflict: Transparent Knowledge Conflict Handling in Retrieval-Augmented Generation,cs.AI,2026-01-11,2026,rag,15,2026-12-08
+2601.07192,1,Relink: Constructing Query-Driven Evidence Graph On-the-Fly for GraphRAG,cs.CL,2026-01-12,2026,rag,12,2026-12-08
+2601.07711,2,Is Agentic RAG worth it? An experimental comparison of RAG approaches,cs.CL,2026-01-12,2026,rag,12,2026-12-08
+2601.08620,2,ViDoRe V3: A Comprehensive Evaluation of Retrieval Augmented Generation in Complex Real-World Scenarios,cs.AI,2026-01-13,2026,rag,52,2026-12-08
+2601.08741,2,From Rows to Reasoning: A Retrieval-Augmented Multimodal Framework for Spreadsheet Understanding,cs.CL,2026-01-13,2026,rag,10,2026-12-08
+2601.09028,2,OpenDecoder: Open Large Language Model Decoding to Incorporate Document Quality in RAG,cs.CL,2026-01-13,2026,rag,25,2026-12-08
+2601.10923,2,Hidden-in-Plain-Text: A Benchmark for Social-Web Indirect Prompt Injection in RAG,cs.CR,2026-01-16,2026,rag,15,2026-12-08
+2601.11255,1,Reasoning in Trees: Improving Retrieval-Augmented Generation for Multi-Hop Question Answering,cs.CL,2026-01-16,2026,rag,15,2026-12-08
+2601.14949,2,What Should I Cite? A RAG Benchmark for Academic Citation Prediction,cs.IR,2026-01-21,2026,rag,16,2026-12-08
+2601.17212,1,DF-RAG: Query-Aware Diversity for Retrieval-Augmented Generation,cs.CL,2026-01-23,2026,rag,12,2026-12-08
+2601.18847,1,MulVul: Retrieval-augmented Multi-Agent Code Vulnerability Detection via Cross-Model Prompt Evolution,cs.SE,2026-01-26,2026,rag,10,2026-12-08
+2601.21340,1,EHR-RAG: Bridging Long-Horizon Structured Electronic Health Records and Large Language Models via Enhanced Retrieval-Augmented Generation,cs.AI,2026-01-29,2026,rag,13,2026-12-08
+2602.00296,2,RAGRouter-Bench: A Dataset and Benchmark for Adaptive RAG Routing,cs.IR,2026-01-30,2026,rag,11,2026-12-08
+2602.02007,4,Beyond RAG for Agent Memory: Retrieval by Decoupling and Aggregation,cs.CL,2026-02-02,2026,rag,28,2026-12-08
+2602.02579,3,ProphetKV: User-Query-Driven Selective Recomputation for Efficient KV Cache Reuse in Retrieval-Augmented Generation,cs.OS,2026-01-31,2026,rag,17,2026-12-08
+2602.03442,1,A-RAG: Scaling Agentic Retrieval-Augmented Generation via Hierarchical Retrieval Interfaces,cs.CL,2026-02-03,2026,rag,45,2026-12-08
+2602.06616,1,Confundo: Learning to Generate Robust Poison for Practical RAG Systems,cs.CR,2026-02-06,2026,rag,10,2026-12-08
+2602.22576,1,Search-P1: Path-Centric Reward Shaping for Stable and Efficient Agentic RAG Training,cs.CL,2026-02-26,2026,rag,20,2026-12-08
+2602.23184,1,MTRAG-UN: A Benchmark for Open Challenges in Multi-Turn RAG Conversations,cs.CL,2026-02-26,2026,rag,35,2026-12-08
+2603.03292,3,From Conflict to Consensus: Boosting Medical Reasoning via Multi-Round Agentic RAG,cs.CL,2026-02-06,2026,rag,12,2026-12-08
+2603.04647,1,Coordinated Semantic Alignment and Evidence Constraints for Retrieval-Augmented Generation with Large Language Models,cs.CL,2026-03-04,2026,rag,19,2026-12-08
+2603.07368,1,Position: LLMs Must Use Functor-Based and RAG-Driven Bias Mitigation for Fairness,cs.CL,2026-03-07,2026,rag,10,2026-12-08
+2603.16877,2,Enhancing Financial Report Question-Answering: A Retrieval-Augmented Generation System with Reranking Analysis,cs.CL,2026-02-18,2026,rag,40,2026-12-08
+2603.18196,3,Retrieval-Augmented LLMs for Security Incident Analysis,cs.CR,2026-03-18,2026,rag,11,2026-12-08
+2603.26815,3,Sustainable Hybrid Document-Routed Retrieval for Financial RAG: Resolving the Robustness-Precision Trade-off,cs.CL,2026-03-26,2026,rag,18,2026-12-08
+2604.05418,3,VideoStir: Understanding Long Videos via Spatio-Temporally Structured and Intent-Aware RAG,cs.CV,2026-04-07,2026,rag,14,2026-12-08
+2604.10734,1,Self-Correcting RAG: Enhancing Faithfulness via MMKP Context Selection and NLI-Guided MCTS,cs.CL,2026-04-12,2026,rag,22,2026-12-08
+2604.23783,1,S2G-RAG: Structured Sufficiency and Gap Judging for Iterative Retrieval-Augmented QA,cs.IR,2026-04-26,2026,rag,27,2026-12-08
+2604.24594,3,Skill Retrieval Augmentation for Agentic AI,cs.CL,2026-04-27,2026,rag,75,2026-12-08
+2605.03534,2,SURE-RAG: Sufficiency and Uncertainty-Aware Evidence Verification for Selective Retrieval-Augmented Generation,cs.CL,2026-05-05,2026,rag,11,2026-12-08
+2605.05253,2,EnterpriseRAG-Bench: A RAG Benchmark for Company Internal Knowledge,cs.IR,2026-05-05,2026,rag,19,2026-12-08
+2605.10114,1,SkillRAE: Agent Skill-Based Context Compilation for Retrieval-Augmented Execution,cs.CL,2026-05-11,2026,rag,12,2026-12-08
+2605.14473,4,Does RAG Know When Retrieval Is Wrong? Diagnosing Context Compliance under Knowledge Conflict,cs.CL,2026-05-14,2026,rag,23,2026-12-08
+2605.28120,1,LegalGraphRAG: Multi-Agent Graph Retrieval-Augmented Generation for Reliable Legal Reasoning,cs.CL,2026-05-27,2026,rag,11,2026-12-08
+2605.29602,1,CogniVerse: Revolutionizing Multi-Modal Retrieval-Augmented Generation with Cognitive Reflection and Geometric Reasoning,cs.CV,2026-05-28,2026,rag,19,2026-12-08
+2607.29402,1,Bridging the Question-Answer Gap in Retrieval-Augmented Generation: Hypothetical Prompt Embeddings,cs.IR,2026-07-31,2026,rag,12,2026-12-08
+2608.02009,3,HALT: Verification-Aware Stopping for Retrieval-Augmented Search Agents,cs.AI,2026-08-03,2026,rag,11,2026-12-08
