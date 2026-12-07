@@ -3,7 +3,12 @@ name = "askdocs"
 version = "0.1.0"
 description = "Add your description here"
 requires-python = ">=3.12,<3.13"
-dependencies = []
+dependencies = [
+    "langchain>=1.5.2",
+    "langchain-google-genai>=4.5.4",
+    "python-dotenv>=1.2.4",
+    "pyyaml>=6.0.4",
+]
 
 [build-system]
 requires = ["uv_build>=0.13.13,<0.14.0"]
